@@ -1,0 +1,1 @@
+export const themes=['animals','fantasy','space']; export function applyTheme(n){document.documentElement.setAttribute('data-theme',themes.includes(n)?n:'animals')}

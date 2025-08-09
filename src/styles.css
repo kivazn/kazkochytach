@@ -1,0 +1,30 @@
+
+:root{--yellow:#fbd34d;--purple:#6a4c93;--blue:#4cc9f0;--green:#80ed99;--bg:#fff9db;--text:#2d2a32}
+:root[data-theme="animals"]{--bg:#fff9db}
+:root[data-theme="fantasy"]{--bg:#f4ecff;--purple:#7b2cbf}
+:root[data-theme="space"]{--bg:#0b132b;--text:#f1faee;--purple:#3a0ca3}
+*{box-sizing:border-box}
+body{margin:0;font-family:ui-rounded,system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans";background:var(--bg);color:var(--text)}
+header{background:linear-gradient(90deg,var(--yellow),var(--green));padding:14px 18px;border-bottom:4px solid var(--purple)}
+h1{margin:0;font-size:1.8rem}
+.container{max-width:1120px;margin:0 auto;padding:16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.card{background:white;color:#2d2a32;border:3px solid var(--purple);border-radius:20px;padding:18px;box-shadow:0 8px 0 rgba(0,0,0,.12);transition:transform .1s ease, box-shadow .1s ease}
+[data-theme="space"] .card{background:#1c2541;color:#f1faee}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 0 rgba(0,0,0,.14)}
+button{font-size:1.05rem;border:3px solid var(--purple);background:var(--yellow);border-radius:14px;padding:10px 14px;cursor:pointer;transform:translateY(0);transition:transform .07s ease, box-shadow .07s ease}
+button:hover{transform:translateY(-1px)}
+button:active{transform:translateY(0)}
+button:focus{outline:4px solid var(--blue);outline-offset:2px}
+.pill{display:inline-block;padding:6px 12px;border-radius:999px;background:var(--blue);color:#0b132b;font-weight:800;font-size:.9rem}
+.progress{width:100%;height:16px;background:#eee7b3;border:2px solid var(--purple);border-radius:999px;overflow:hidden}
+.progress>div{height:100%;background:var(--green);transition:width .4s ease}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:3px solid var(--purple);border-radius:12px;background:white;margin:6px 6px 0 0}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+input[type="number"],input[type="text"],select{padding:8px;border-radius:10px;border:2px solid var(--purple);font-size:1rem}
+.avatar{width:72px;height:72px;border-radius:14px;border:3px solid var(--purple);object-fit:cover;background:#ddd}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:760px){.grid-2{grid-template-columns:1fr}}
+small.muted{opacity:.7}
+.confetti{position:fixed;inset:0;pointer-events:none;animation:fadeOut 1.8s ease forwards}
+@keyframes fadeOut{to{opacity:0;transform:translateY(-10px)}}
